@@ -61,8 +61,3 @@ choices.forEach((choice) => {
     playGame(userChoice);
   });
 });
-
-console.log(genCompChoice);  
-console.log(userChoice);
-console.log(playGame);
-console.log(choices);
